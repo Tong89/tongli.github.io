@@ -339,12 +339,12 @@ nav{flex-wrap:wrap;gap:12px 22px}
 .hero-profile .recognition span{font-size:12px;color:#003366;background:#f5f8fc;border-color:#bdcfe3}
 .hero-profile .contacts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 13px;margin-top:10px}
 .hero-profile .contacts a{font-size:14px;line-height:1.4;overflow-wrap:anywhere}
-.hero-profile .contacts a:first-child{grid-column:1/-1}
+.hero-profile .contacts a[href^="mailto:"]{grid-column:1/-1}
 .reference-layout .direction-kicker,.news-list time,.venue,.year-label{color:#996600}
 @media(max-width:1020px){.intro{gap:25px;grid-template-columns:minmax(0,1.5fr) minmax(285px,1fr)}.hero-profile{padding:15px}.hero-profile .contacts a{font-size:13px}}
 @media(max-width:840px){.js .top nav.show{background:white}.js .top nav.show a{color:#003366}.js .top nav.show a.button{background:#003366;color:white;border-color:#003366}.intro{grid-template-columns:1fr;padding:32px 0;gap:20px}.intro .bio{display:block}.hero-profile{max-width:none}.topo{height:100%;width:63%;opacity:.4}}
 @media(max-width:650px){.intro{display:grid;grid-template-columns:1fr;padding:26px 0;gap:18px}.intro .bio{display:block}.name,.position,.lead{grid-area:auto}.hero-profile{padding:15px}.hero-profile .contacts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.name h1{font-size:clamp(44px,11vw,64px)}}
-@media(max-width:370px){.hero-profile .contacts{grid-template-columns:1fr}.hero-profile .contacts a:first-child{grid-column:auto}}
+@media(max-width:370px){.hero-profile .contacts{grid-template-columns:1fr}.hero-profile .contacts a[href^="mailto:"]{grid-column:auto}}
 @media print{.top,.topo{display:none}.intro{display:block}.hero-profile{box-shadow:none}}
 </style>
 </head>
@@ -371,6 +371,7 @@ nav{flex-wrap:wrap;gap:12px 22px}
 <h2 class="profile-label links-label">Academic profiles &amp; contact</h2>
 <div class="contacts">
 <a href="mailto:tliay@hnu.edu.cn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg> tliay@hnu.edu.cn</a>
+<a href="mailto:tliay@connect.ust.hk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg> tliay@connect.ust.hk</a>
 <a href="https://scholar.google.com/citations?user=0AYNIiAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
 <a href="https://dblp.org/pid/29/3826-13.html" target="_blank" rel="noopener noreferrer">DBLP ↗</a>
 <a href="https://github.com/Tong89" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -829,7 +830,7 @@ nav{flex-wrap:wrap;gap:12px 22px}
 </section>
 </div>
 </div></main>
-<footer class="foot"><div class="wrap bar-end"><span>Tong Li &nbsp;·&nbsp; Hunan University &nbsp;·&nbsp; Changsha, China</span><a href="mailto:tliay@hnu.edu.cn">tliay@hnu.edu.cn</a><a href="#home" class="inline">Back to top <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a></div></footer>
+<footer class="foot"><div class="wrap bar-end"><span>Tong Li &nbsp;·&nbsp; Hunan University &nbsp;·&nbsp; Changsha, China</span><a href="mailto:tliay@hnu.edu.cn">tliay@hnu.edu.cn</a><a href="mailto:tliay@connect.ust.hk">tliay@connect.ust.hk</a><a href="#home" class="inline">Back to top <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a></div></footer>
 <script>
 (() => {
   const find = s => document.querySelector(s);
